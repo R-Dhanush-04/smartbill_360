@@ -1,0 +1,23 @@
+# Backend
+smartbill-backend/target/
+smartbill-backend/.idea/
+smartbill-backend/*.iml
+
+# Frontend
+smartbill-frontend/node_modules/
+smartbill-frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Logs
+*.log
+
+# IDE and OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

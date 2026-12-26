@@ -1,0 +1,357 @@
+
+.branch-page {
+  padding: 24px;
+  color: #26324b;
+}
+
+.branch-header,
+.branch-header-actions,
+.branch-toolbar,
+.branch-card-top,
+.branch-card-actions,
+.branch-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.branch-header {
+  margin-bottom: 24px;
+}
+
+.branch-header h1 {
+  margin: 0 0 6px;
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.branch-header p {
+  margin: 0;
+  color: #7b8498;
+}
+
+.branch-add-btn,
+.branch-refresh-btn,
+.branch-edit-btn,
+.branch-delete-btn,
+.branch-save-btn,
+.branch-cancel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 11px;
+  padding: 10px 15px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.branch-add-btn,
+.branch-save-btn {
+  background: #e04858;
+  color: #fff;
+}
+
+.branch-refresh-btn,
+.branch-edit-btn {
+  background: #e9efff;
+  color: #5365a7;
+}
+
+.branch-delete-btn {
+  background: #fff0ef;
+  color: #c05259;
+}
+
+.branch-cancel-btn {
+  background: #f0f2f6;
+  color: #58647a;
+}
+
+.branch-add-btn:disabled,
+.branch-refresh-btn:disabled,
+.branch-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.branch-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 260px));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.branch-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(35, 48, 75, 0.04);
+}
+
+.branch-stat-icon,
+.branch-card-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: #e1f5f1;
+  color: #e04858;
+}
+
+.branch-stat-card span {
+  color: #7b8498;
+  font-size: 13px;
+}
+
+.branch-stat-card h2 {
+  margin: 5px 0 0;
+  font-size: 25px;
+}
+
+.branch-toolbar {
+  margin-bottom: 20px;
+}
+
+.branch-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 430px);
+  padding: 0 14px;
+  border: 1px solid #e5e9f0;
+  border-radius: 12px;
+  background: #fff;
+  color: #8791a4;
+}
+
+.branch-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #26324b;
+}
+
+.branch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 18px;
+}
+
+.branch-card {
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(35, 48, 75, 0.04);
+}
+
+.branch-card-top {
+  margin-bottom: 17px;
+}
+
+.branch-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e5f7ef;
+  color: #ff5d6d;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.branch-card h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.branch-code {
+  color: #777f96;
+  font-size: 13px;
+  margin-bottom: 17px;
+}
+
+.branch-info {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.branch-info > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #68758a;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.branch-info svg {
+  flex-shrink: 0;
+  color: #8a91a5;
+}
+
+.branch-card-actions {
+  justify-content: flex-start;
+  padding-top: 14px;
+  border-top: 1px solid #edf0f5;
+}
+
+.branch-error {
+  margin-bottom: 16px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #fff0f0;
+  color: #b54750;
+}
+
+.branch-state,
+.branch-empty {
+  padding: 45px 20px;
+  text-align: center;
+  color: #7b8498;
+}
+
+.branch-empty {
+  background: #fff;
+  border: 1px dashed #dfe4ed;
+  border-radius: 16px;
+}
+
+.branch-empty svg {
+  color: #8b91b8;
+}
+
+.branch-empty h3 {
+  margin: 12px 0 5px;
+  color: #35415a;
+}
+
+.branch-empty p {
+  margin: 0;
+}
+
+.branch-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(29, 39, 60, 0.42);
+}
+
+.branch-modal {
+  width: min(100%, 510px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 23px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(20, 30, 50, 0.2);
+}
+
+.branch-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.branch-modal-header h2 {
+  margin: 0 0 5px;
+  font-size: 21px;
+}
+
+.branch-modal-header p {
+  margin: 0;
+  color: #7b8498;
+  font-size: 13px;
+}
+
+.branch-close-btn {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 0;
+  border-radius: 10px;
+  background: #f0f2f6;
+  color: #59647a;
+  cursor: pointer;
+}
+
+.branch-form-group {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.branch-form-group label {
+  color: #46516a;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.branch-form-group input,
+.branch-form-group textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e1e6ee;
+  border-radius: 10px;
+  outline: none;
+  color: #26324b;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.branch-form-group input:focus,
+.branch-form-group textarea:focus {
+  border-color: #ffb0b8;
+  box-shadow: 0 0 0 3px rgba(8, 127, 112, 0.09);
+}
+
+.branch-form-group textarea {
+  resize: vertical;
+}
+
+.branch-form-actions {
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+@media (max-width: 650px) {
+  .branch-page {
+    padding: 15px;
+  }
+
+  .branch-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .branch-header-actions {
+    width: 100%;
+  }
+
+  .branch-header-actions button {
+    flex: 1;
+  }
+
+  .branch-grid {
+    grid-template-columns: 1fr;
+  }
+}

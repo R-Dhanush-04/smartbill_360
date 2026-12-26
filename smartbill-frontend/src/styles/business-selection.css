@@ -1,0 +1,301 @@
+
+/* ========================================
+   BUSINESS SELECTION PAGE
+======================================== */
+
+.business-selection-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background:
+    radial-gradient(circle at 10% 10%, #fff1f3 0, transparent 30%),
+    radial-gradient(circle at 90% 90%, #fff1f3 0, transparent 30%),
+    #fcf8f3;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ========================================
+   MAIN CARD
+======================================== */
+
+.business-selection-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #efe5da;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(49, 58, 89, 0.07);
+}
+
+/* ========================================
+   BRAND SECTION
+======================================== */
+
+.business-selection-brand {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.business-selection-logo {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #fff1f3;
+  color: #ff5d6d;
+  box-shadow: 0 5px 14px rgba(255, 93, 109, 0.10);
+}
+
+.business-selection-brand h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: #2d2522;
+  margin: 0;
+}
+
+.business-selection-brand h2 span {
+  color: #7f67c9;
+}
+
+.business-selection-brand p,
+.business-selection-heading p {
+  color: #6e625c;
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+.business-selection-heading {
+  margin-bottom: 20px;
+}
+
+.business-selection-heading h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: #2d2522;
+  margin: 0;
+}
+
+/* ========================================
+   BUSINESS LIST
+======================================== */
+
+.business-selection-list {
+  display: grid;
+  gap: 12px;
+}
+
+.business-selection-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #efe5da;
+  border-radius: 13px;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.business-selection-item:hover {
+  border-color: #ffcfd6;
+  background: #fffafb;
+  box-shadow: 0 5px 16px rgba(255, 93, 109, 0.07);
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   BUSINESS ICON
+======================================== */
+
+.business-selection-item-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #f2ecff;
+  color: #7f67c9;
+}
+
+/* Alternate colors for business items */
+
+.business-selection-item:nth-child(2) .business-selection-item-icon {
+  background: #fff1f3;
+  color: #e46a7a;
+}
+
+.business-selection-item:nth-child(3) .business-selection-item-icon {
+  background: #fff1f3;
+  color: #e46a7a;
+}
+
+.business-selection-item:nth-child(4) .business-selection-item-icon {
+  background: #f2ecff;
+  color: #7f67c9;
+}
+
+/* ========================================
+   BUSINESS DETAILS
+======================================== */
+
+.business-selection-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.business-selection-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #2d2522;
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.business-selection-info span {
+  font-size: 12px;
+  color: #6e625c;
+  text-transform: capitalize;
+}
+
+/* ========================================
+   SELECT BUTTON
+======================================== */
+
+.business-select-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 9px;
+  background: #ff5d6d;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.business-select-button:hover:not(:disabled) {
+  background: #e04858;
+  box-shadow: 0 5px 13px rgba(255, 93, 109, 0.22);
+  transform: translateY(-1px);
+}
+
+.business-select-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.business-selection-empty {
+  text-align: center;
+  padding: 30px 16px;
+  color: #6e625c;
+  background: #fffafb;
+  border: 1px dashed #efe0ca;
+  border-radius: 13px;
+}
+
+.business-selection-empty svg {
+  color: #7f67c9;
+  margin-bottom: 12px;
+}
+
+.business-selection-empty h4 {
+  font-size: 17px;
+  color: #2d2522;
+  font-weight: 700;
+}
+
+.business-selection-empty p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.business-selection-footer {
+  text-align: center;
+  margin: 24px 0 0;
+  color: #6e625c;
+  font-size: 13px;
+}
+
+.business-selection-footer button {
+  border: 0;
+  background: none;
+  color: #ff5d6d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.business-selection-footer button:hover {
+  color: #e04858;
+  text-decoration: underline;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 520px) {
+  .business-selection-page {
+    padding: 18px 12px;
+  }
+
+  .business-selection-card {
+    padding: 24px 18px;
+    border-radius: 15px;
+  }
+
+  .business-selection-item {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .business-selection-item-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .business-select-button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .business-selection-item,
+  .business-select-button {
+    transition: none;
+  }
+}

@@ -1,0 +1,382 @@
+
+/* ========================================
+   SUPER ADMIN SUBSCRIPTION PLANS PAGE
+======================================== */
+
+.super-plans-page {
+    padding: 24px;
+    color: #e04858;
+}
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.super-plans-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.super-plans-eyebrow {
+    color: #ff5d6d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.super-plans-header h2 {
+    margin: 7px 0;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.super-plans-header p {
+    margin: 0;
+    color: #7b8495;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.super-plan-primary-btn,
+.super-plan-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.super-plan-primary-btn {
+    background: #ff5d6d;
+    color: #ffffff;
+}
+
+.super-plan-primary-btn:hover {
+    background: #e04858;
+}
+
+.super-plan-primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.super-plan-secondary-btn {
+    background: #f0f3f7;
+    color: #344054;
+}
+
+
+/* ========================================
+   ALERT MESSAGES
+======================================== */
+
+.super-plan-alert {
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.super-plan-alert.error {
+    background: #fff0f0;
+    color: #b42318;
+}
+
+.super-plan-alert.success {
+    background: #eaf8f3;
+    color: #e04858;
+}
+
+
+/* ========================================
+   SEARCH AND TOOLBAR
+======================================== */
+
+.super-plans-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.super-plan-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: min(520px, 100%);
+    padding: 0 13px;
+    background: #ffffff;
+    border: 1px solid #e5e9f0;
+    border-radius: 11px;
+    color: #8b95a5;
+}
+
+.super-plan-search input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #e04858;
+}
+
+
+/* ========================================
+   FORM AND TABLE CARDS
+======================================== */
+
+.super-plan-form-card,
+.super-plans-table-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border: 1px solid #e9edf3;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(31, 45, 61, 0.04);
+}
+
+
+/* ========================================
+   FORM HEADER AND TABLE HEADER
+======================================== */
+
+.super-plan-form-header,
+.super-plans-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.super-plan-form-header h3,
+.super-plans-table-header h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.super-plans-table-header span {
+    color: #7b8495;
+    font-size: 13px;
+}
+
+.super-plan-close-btn {
+    display: grid;
+    place-items: center;
+    padding: 7px;
+    border: none;
+    border-radius: 8px;
+    background: #f2f4f7;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   SUBSCRIPTION PLAN FORM
+======================================== */
+
+.super-plan-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.super-plan-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.super-plan-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.super-plan-field label {
+    color: #475467;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.super-plan-field input,
+.super-plan-field textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #dfe5ec;
+    border-radius: 9px;
+    outline: none;
+    font: inherit;
+    color: #e04858;
+    background: #ffffff;
+}
+
+.super-plan-field input:focus,
+.super-plan-field textarea:focus {
+    border-color: #ff5d6d;
+    box-shadow: 0 0 0 3px rgba(21, 155, 145, 0.1);
+}
+
+
+/* ========================================
+   FORM ACTION BUTTONS
+======================================== */
+
+.super-plan-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   SUBSCRIPTION PLANS TABLE
+======================================== */
+
+.super-plans-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.super-plans-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.super-plans-table th {
+    padding: 13px 12px;
+    background: #fffafb;
+    color: #667085;
+    font-size: 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.super-plans-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.super-plans-table td strong,
+.super-plans-table td small {
+    display: block;
+}
+
+.super-plans-table td small {
+    margin-top: 4px;
+    color: #8993a3;
+}
+
+
+/* ========================================
+   PLAN STATUS
+======================================== */
+
+.super-plan-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.super-plan-status.active {
+    background: #e8f7ef;
+    color: #ff5d6d;
+}
+
+.super-plan-status.inactive {
+    background: #fff0ed;
+    color: #c24132;
+}
+
+
+/* ========================================
+   TABLE ACTION BUTTONS
+======================================== */
+
+.super-plan-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.super-plan-actions button {
+    display: grid;
+    place-items: center;
+    padding: 7px;
+    border: 1px solid #e5e9f0;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #475467;
+    cursor: pointer;
+}
+
+.super-plan-actions button:hover {
+    background: #eef8f7;
+    color: #ff5d6d;
+}
+
+
+/* ========================================
+   EMPTY AND LOADING MESSAGE
+======================================== */
+
+.super-plan-empty {
+    padding: 35px 15px;
+    text-align: center;
+    color: #8993a3;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 700px) {
+
+    .super-plans-page {
+        padding: 15px;
+    }
+
+    .super-plans-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .super-plans-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .super-plan-search {
+        width: 100%;
+    }
+
+    .super-plan-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .super-plan-field.full-width {
+        grid-column: auto;
+    }
+
+    .super-plan-form-card,
+    .super-plans-table-card {
+        padding: 14px;
+    }
+}

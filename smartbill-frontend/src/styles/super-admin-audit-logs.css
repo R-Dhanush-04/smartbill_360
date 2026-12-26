@@ -1,0 +1,332 @@
+
+/* ================================
+   Page Layout
+================================ */
+
+.super-admin-audit-page {
+    padding: 24px;
+    color: #25324b;
+}
+
+.audit-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.audit-page-header > div:first-child {
+    position: relative;
+    padding-left: 54px;
+}
+
+.audit-heading-icon {
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #e7f5f2;
+    color: #ff5d6d;
+}
+
+.audit-page-header h2 {
+    margin: 0 0 6px;
+    font-size: 25px;
+    font-weight: 750;
+    color: #25324b;
+}
+
+.audit-page-header p {
+    margin: 0;
+    color: #7b8798;
+    font-size: 14px;
+}
+
+.audit-refresh-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 10px;
+    padding: 9px 15px;
+}
+
+/* ================================
+   Summary Card
+================================ */
+
+.audit-summary-card {
+    border: 1px solid #edf0f5;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(35, 50, 75, 0.04);
+}
+
+.audit-summary-card .card-body {
+    padding: 20px;
+}
+
+.audit-summary-card span {
+    color: #778397;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.audit-summary-card h3 {
+    margin: 10px 0 4px;
+    color: #25324b;
+    font-size: 28px;
+    font-weight: 750;
+}
+
+.audit-summary-card small {
+    color: #929cad;
+    font-size: 12px;
+}
+
+/* ================================
+   Filter Card
+================================ */
+
+.audit-filter-card,
+.audit-table-card {
+    border: 1px solid #edf0f5;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(35, 50, 75, 0.04);
+}
+
+.audit-filter-card {
+    margin-bottom: 22px;
+}
+
+.audit-filter-card .card-body {
+    padding: 22px;
+}
+
+.audit-filter-card h5 {
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #25324b;
+}
+
+.audit-filter-card .form-label {
+    color: #59677d;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.audit-filter-card .form-control,
+.audit-filter-card .form-select {
+    min-height: 42px;
+    border-color: #e4e9f0;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.audit-filter-card .form-control:focus,
+.audit-filter-card .form-select:focus {
+    border-color: #b9a3ea;
+    box-shadow: 0 0 0 3px rgba(38, 157, 139, 0.1);
+}
+
+.audit-filter-actions {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.audit-filter-actions .btn {
+    min-height: 42px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.audit-search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex: 1;
+    border: none;
+    background: #ff5d6d;
+    color: #ffffff;
+}
+
+.audit-search-btn:hover {
+    background: #e04858;
+}
+
+/* ================================
+   Table
+================================ */
+
+.audit-table-card .card-body {
+    padding: 22px;
+}
+
+.audit-table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.audit-table-heading h5 {
+    margin: 0 0 5px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.audit-table-heading p {
+    margin: 0;
+    color: #8a95a5;
+    font-size: 13px;
+}
+
+.audit-table-heading > span {
+    color: #ff5d6d;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.audit-table {
+    min-width: 1050px;
+    margin-bottom: 0;
+}
+
+.audit-table thead th {
+    padding: 14px 12px;
+    background: #f7f9fc;
+    color: #647187;
+    border-bottom: 1px solid #e9edf3;
+    font-size: 11px;
+    font-weight: 750;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.audit-table tbody td {
+    padding: 15px 12px;
+    color: #46546a;
+    border-bottom-color: #f0f2f6;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.audit-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.audit-table .badge {
+    padding: 6px 9px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.audit-description {
+    min-width: 200px;
+    max-width: 280px;
+    overflow-wrap: anywhere;
+}
+
+.audit-date {
+    min-width: 155px;
+    white-space: nowrap;
+}
+
+/* ================================
+   Loading and Empty States
+================================ */
+
+.audit-loading,
+.audit-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+    gap: 12px;
+    color: #8490a1;
+    font-size: 13px;
+}
+
+.audit-loading .spinner-border {
+    color: #ff5d6d;
+}
+
+.audit-loading p {
+    margin: 0;
+}
+
+/* ================================
+   Pagination
+================================ */
+
+.audit-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f5;
+}
+
+.audit-pagination span {
+    color: #788599;
+    font-size: 12px;
+}
+
+.audit-pagination > div {
+    display: flex;
+    gap: 8px;
+}
+
+.audit-pagination .btn {
+    min-width: 82px;
+    border-radius: 8px;
+}
+
+/* ================================
+   Responsive
+================================ */
+
+@media (max-width: 768px) {
+    .super-admin-audit-page {
+        padding: 16px;
+    }
+
+    .audit-page-header {
+        align-items: flex-start;
+    }
+
+    .audit-page-header h2 {
+        font-size: 21px;
+    }
+
+    .audit-refresh-btn {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .audit-filter-card .card-body,
+    .audit-table-card .card-body {
+        padding: 16px;
+    }
+
+    .audit-filter-actions {
+        align-items: stretch;
+    }
+
+    .audit-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

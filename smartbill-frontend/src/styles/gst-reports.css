@@ -1,0 +1,522 @@
+/* ========================================
+   GST REPORTS PAGE
+======================================== */
+
+.gst-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding-bottom: 30px;
+  color: var(--sb-text, #27334a);
+}
+
+.gst-header,
+.gst-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.gst-eyebrow {
+  color: #7770bb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gst-header h1 {
+  margin: 7px 0;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.gst-header p,
+.gst-section-title p {
+  margin: 0;
+  color: var(--sb-muted, #7c8798);
+  font-size: 13px;
+}
+
+.gst-refresh-button,
+.gst-apply-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 16px;
+  background: #e9e5ff;
+  color: #5c50a0;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.gst-refresh-button:disabled,
+.gst-apply-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   FILTERS
+======================================== */
+
+.gst-filter-card,
+.gst-summary-card,
+.gst-export-card,
+.gst-table-section {
+  background: var(--sb-card, #ffffff);
+  border: 1px solid var(--sb-border, #e9edf3);
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(35, 48, 75, 0.035);
+}
+
+.gst-filter-card {
+  padding: 22px;
+}
+
+.gst-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 20px;
+  color: #6b63b5;
+}
+
+.gst-section-heading h2 {
+  margin: 0;
+  color: var(--sb-text, #27334a);
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.gst-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.gst-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gst-field label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--sb-text, #374151);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gst-field input,
+.gst-field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--sb-border, #e1e6ef);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--sb-text, #27334a);
+  font-size: 13px;
+  outline: none;
+}
+
+.gst-field input:focus,
+.gst-field select:focus {
+  border-color: #8c80d5;
+  box-shadow: 0 0 0 3px rgba(140, 128, 213, 0.12);
+}
+
+.gst-filter-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid var(--sb-border, #edf0f5);
+}
+
+.gst-filter-footer > span {
+  color: var(--sb-muted, #7c8798);
+  font-size: 12px;
+}
+
+/* ========================================
+   ALERTS
+======================================== */
+
+.gst-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 11px;
+  font-size: 13px;
+}
+
+.gst-alert-error {
+  background: #fff0f0;
+  color: #b54747;
+  border: 1px solid #f5d1d1;
+}
+
+.gst-alert-success {
+  background: #e9f8ef;
+  color: #27764b;
+  border: 1px solid #c9ecd6;
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.gst-section-title {
+  margin-bottom: 16px;
+}
+
+.gst-section-title h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.gst-period,
+.gst-record-count {
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: #f0edff;
+  color: #6359a7;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+/* ========================================
+   SUMMARY CARDS
+======================================== */
+
+.gst-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gst-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  min-width: 0;
+}
+
+.gst-summary-icon,
+.gst-export-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+}
+
+.gst-summary-card span {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--sb-muted, #7c8798);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.gst-summary-card strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.gst-summary-icon.lavender,
+.gst-export-icon.lavender {
+  background: #eee9ff;
+  color: #7464c5;
+}
+
+.gst-summary-icon.mint,
+.gst-export-icon.mint {
+  background: #e0f6e9;
+  color: #32976b;
+}
+
+.gst-summary-icon.peach {
+  background: #ffeadc;
+  color: #d17a45;
+}
+
+.gst-summary-icon.sky {
+  background: #e1efff;
+  color: #5289c7;
+}
+
+.gst-summary-icon.rose {
+  background: #ffe5ed;
+  color: #ca6685;
+}
+
+.gst-summary-icon.yellow {
+  background: #fff3cf;
+  color: #b58a2e;
+}
+
+.gst-summary-icon.indigo {
+  background: #e7eaff;
+  color: #6875c6;
+}
+
+/* ========================================
+   EXPORT CARDS
+======================================== */
+
+.gst-export-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.gst-export-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 21px;
+}
+
+.gst-export-content h3 {
+  margin: 0 0 7px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.gst-export-content p {
+  margin: 0;
+  color: var(--sb-muted, #7c8798);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gst-export-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: auto;
+}
+
+.gst-export-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 39px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.gst-export-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.gst-pdf-button {
+  background: #ffe8e8;
+  color: #b64e55;
+}
+
+.gst-excel-button {
+  background: #e2f5e9;
+  color: #32805a;
+}
+
+/* ========================================
+   GSTR-1 TABLE
+======================================== */
+
+.gst-table-section {
+  padding: 22px;
+  min-width: 0;
+}
+
+.gst-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--sb-border, #edf0f5);
+  border-radius: 11px;
+}
+
+.gst-table {
+  width: 100%;
+  min-width: 1250px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.gst-table th {
+  padding: 14px 13px;
+  background: #f4f2ff;
+  color: #5f578f;
+  text-align: left;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.gst-table td {
+  padding: 14px 13px;
+  border-top: 1px solid var(--sb-border, #edf0f5);
+  color: var(--sb-text, #465166);
+  white-space: nowrap;
+}
+
+.gst-table tbody tr:hover {
+  background: #faf9ff;
+}
+
+.gst-invoice-number {
+  color: #6d61b2 !important;
+  font-weight: 800;
+}
+
+.gst-total-cell {
+  font-weight: 750;
+}
+
+/* ========================================
+   LOADING AND EMPTY STATES
+======================================== */
+
+.gst-loading,
+.gst-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 145px;
+  color: var(--sb-muted, #7c8798);
+  font-size: 13px;
+}
+
+.gst-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e7e2ff;
+  border-top-color: #786cc5;
+  border-radius: 50%;
+  animation: gst-spin 0.8s linear infinite;
+}
+
+@keyframes gst-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.gst-empty {
+  flex-direction: column;
+  gap: 9px;
+  padding: 30px;
+  text-align: center;
+}
+
+.gst-empty > svg {
+  color: #9990cf;
+}
+
+.gst-empty h3 {
+  margin: 0;
+  color: var(--sb-text, #27334a);
+  font-size: 15px;
+}
+
+.gst-empty p {
+  margin: 0;
+  color: var(--sb-muted, #7c8798);
+  font-size: 12px;
+}
+
+/* ========================================
+   NOTE
+======================================== */
+
+.gst-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: #edf4ff;
+  color: #5275a0;
+}
+
+.gst-note svg {
+  flex-shrink: 0;
+}
+
+.gst-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+  .gst-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gst-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .gst-header,
+  .gst-section-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gst-header h1 {
+    font-size: 23px;
+  }
+
+  .gst-filter-card,
+  .gst-table-section {
+    padding: 16px;
+  }
+
+  .gst-filter-grid,
+  .gst-summary-grid,
+  .gst-export-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gst-filter-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gst-period {
+    white-space: normal;
+  }
+}
